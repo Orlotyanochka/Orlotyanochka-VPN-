@@ -1,0 +1,415 @@
+#profile-title: Obhod VPN || WhiteList 🏳
+#profile-update-interval: (10)
+#support-url: можно свой аккаунт написать (https://t.me/@Orlotyanochka)
+#profile-web-page-url: @obhodbelogolista67 
+#announce: Лучший впн у @Orlotyanochka 
+#subscription-userinfo: upload=0; download=0; total=0; expire=3803752800
+
+{
+  "dns": {
+    "servers": [
+      "1.1.1.1",
+      "1.0.0.1"
+    ],
+    "queryStrategy": "UseIP"
+  },
+  "routing": {
+    "rules": [
+      {
+        "type": "field",
+        "domain": [
+          "domain:paymaster.pro",
+          "domain:unitpay.me",
+          "domain:paykeeper.pro",
+          "domain:robokassa.com",
+          "domain:paybox.money",
+          "domain:payture.com",
+          "domain:liqpay.com",
+          "domain:m-pos.pro",
+          "domain:cloudpayments.com",
+          "domain:best2pay.com",
+          "domain:tinkoffpay.com",
+          "domain:interkassa.com",
+          "domain:webmoney.com",
+          "domain:payanyway.com",
+          "domain:metib.online",
+          "domain:gateline.net",
+          "domain:cryptocloud.plus",
+          "domain:rukassa.is",
+          "domain:morune.com",
+          "domain:enot.io",
+          "domain:wata.pro",
+          "domain:payselection.com",
+          "domain:walletone.com",
+          "domain:aaio.so",
+          "domain:atol.online",
+          "domain:freekassa.com",
+          "domain:kassa.ai",
+          "domain:fkwallet.io",
+          "domain:kassa.shop"
+        ],
+        "outboundTag": "direct"
+      }
+    ]
+  },
+  "inbounds": [
+    {
+      "tag": "socks",
+      "port": 10808,
+      "listen": "127.0.0.1",
+      "protocol": "socks",
+      "settings": {
+        "udp": true,
+        "auth": "noauth"
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    },
+    {
+      "tag": "http",
+      "port": 10809,
+      "listen": "127.0.0.1",
+      "protocol": "http",
+      "settings": {
+        "allowTransparent": false
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "proxy",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "144.31.221.225",
+            "port": 443,
+            "users": [
+              {
+                "id": "97121822-be42-4129-96a4-29e5f1d93433",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "max.ru",
+          "show": false,
+          "publicKey": "-6hELBgEfeTv7ODORoypW1sjGIytL1XPoEBfGoQ33Ww",
+          "shortId": "ece6aa6a0ea48e09",
+          "spiderX": "/"
+        }
+      }
+    },
+    {
+      "tag": "direct",
+      "protocol": "freedom"
+    },
+    {
+      "tag": "block",
+      "protocol": "blackhole"
+    }
+  ],
+  "remarks": "🇩🇪ОБХОД VPN 🏳 || Безлимит"
+}
+
+{
+  "dns": {
+    "servers": [
+      "1.1.1.1",
+      "1.0.0.1"
+    ],
+    "queryStrategy": "UseIP"
+  },
+  "routing": {
+    "rules": [
+      {
+        "type": "field",
+        "domain": [
+          "domain:paymaster.pro",
+          "domain:unitpay.me",
+          "domain:paykeeper.pro",
+          "domain:robokassa.com",
+          "domain:paybox.money",
+          "domain:payture.com",
+          "domain:liqpay.com",
+          "domain:m-pos.pro",
+          "domain:cloudpayments.com",
+          "domain:best2pay.com",
+          "domain:tinkoffpay.com",
+          "domain:interkassa.com",
+          "domain:webmoney.com",
+          "domain:payanyway.com",
+          "domain:metib.online",
+          "domain:gateline.net",
+          "domain:cryptocloud.plus",
+          "domain:rukassa.is",
+          "domain:morune.com",
+          "domain:enot.io",
+          "domain:wata.pro",
+          "domain:payselection.com",
+          "domain:walletone.com",
+          "domain:aaio.so",
+          "domain:atol.online",
+          "domain:freekassa.com",
+          "domain:kassa.ai",
+          "domain:fkwallet.io",
+          "domain:kassa.shop"
+        ],
+        "outboundTag": "direct"
+      }
+    ]
+  },
+  "inbounds": [
+    {
+      "tag": "socks",
+      "port": 10808,
+      "listen": "127.0.0.1",
+      "protocol": "socks",
+      "settings": {
+        "udp": true,
+        "auth": "noauth"
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    },
+    {
+      "tag": "http",
+      "port": 10809,
+      "listen": "127.0.0.1",
+      "protocol": "http",
+      "settings": {
+        "allowTransparent": false
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "proxy",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "51.250.70.202",
+            "port": 443,
+            "users": [
+              {
+                "id": "97121822-be42-4129-96a4-29e5f1d93433",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "mode": "packet-up",
+          "host": "",
+          "path": "/"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "max.ru",
+          "show": false,
+          "publicKey": "fk8h6FWIuRvdMnmyWYuA0mmqaU3Dhlpv38ovGzaozRg",
+          "shortId": "a1b2c3d4e5f67890",
+          "spiderX": "/",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "direct",
+      "protocol": "freedom"
+    },
+    {
+      "tag": "block",
+      "protocol": "blackhole"
+    }
+  ],
+  "remarks": "🇩🇪ОБХОД VPN 🏳 || Лимит 5гб"
+}
+
+{
+  "dns": {
+    "servers": [
+      "1.1.1.1",
+      "1.0.0.1"
+    ],
+    "queryStrategy": "UseIP"
+  },
+  "routing": {
+    "rules": [
+      {
+        "type": "field",
+        "domain": [
+          "domain:paymaster.pro",
+          "domain:unitpay.me",
+          "domain:paykeeper.pro",
+          "domain:robokassa.com",
+          "domain:paybox.money",
+          "domain:payture.com",
+          "domain:liqpay.com",
+          "domain:m-pos.pro",
+          "domain:cloudpayments.com",
+          "domain:best2pay.com",
+          "domain:tinkoffpay.com",
+          "domain:interkassa.com",
+          "domain:webmoney.com",
+          "domain:payanyway.com",
+          "domain:metib.online",
+          "domain:gateline.net",
+          "domain:cryptocloud.plus",
+          "domain:rukassa.is",
+          "domain:morune.com",
+          "domain:enot.io",
+          "domain:wata.pro",
+          "domain:payselection.com",
+          "domain:walletone.com",
+          "domain:aaio.so",
+          "domain:atol.online",
+          "domain:freekassa.com",
+          "domain:kassa.ai",
+          "domain:fkwallet.io",
+          "domain:kassa.shop"
+        ],
+        "outboundTag": "direct"
+      }
+    ]
+  },
+  "inbounds": [
+    {
+      "tag": "socks",
+      "port": 10808,
+      "listen": "127.0.0.1",
+      "protocol": "socks",
+      "settings": {
+        "udp": true,
+        "auth": "noauth"
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    },
+    {
+      "tag": "http",
+      "port": 10809,
+      "listen": "127.0.0.1",
+      "protocol": "http",
+      "settings": {
+        "allowTransparent": false
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "proxy",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "51.250.70.202",
+            "port": 5443,
+            "users": [
+              {
+                "id": "97121822-be42-4129-96a4-29e5f1d93433",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "mode": "packet-up",
+          "host": "",
+          "path": "/"
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "max.ru",
+          "show": false,
+          "publicKey": "W2vJSgaLTccoinZXQXjsnvEZN1yS7_eOjgx5H8fhS0A",
+          "shortId": "e5fa9569c4d0cb5e",
+          "spiderX": "/"
+        }
+      }
+    },
+    {
+      "tag": "direct",
+      "protocol": "freedom"
+    },
+    {
+      "tag": "block",
+      "protocol": "blackhole"
+    }
+  ],
+  "remarks": " 🇷🇺ОБХОД VPN 🏳  || Лимит 5гб"
+}
+
+vless://12eece11-16ca-4389-99d8-bad7febaa6f8@gb.safepass.click:443?mode=auto&path=%2F&security=reality&encryption=none&extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxConcurrentPosts%22%3A100.0%2C%22scMaxEachPostBytes%22%3A1000000.0%2C%22scMinPostsIntervalMs%22%3A30.0%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=ELp9PUvVnkoFJYiscWrbnPXRnsYdELSCbIz9wNmMRRw&fp=chrome&allowinsecure=0&type=xhttp&sni=www.samsung.com#🇺🇸ОБХОД VPN || Безлимит 
+
+vless://12eece11-16ca-4389-99d8-bad7febaa6f8@tr.safepass.click:443?mode=auto&path=%2F&security=reality&encryption=none&extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxConcurrentPosts%22%3A100.0%2C%22scMaxEachPostBytes%22%3A1000000.0%2C%22scMinPostsIntervalMs%22%3A30.0%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=ELp9PUvVnkoFJYiscWrbnPXRnsYdELSCbIz9wNmMRRw&fp=chrome&allowinsecure=0&type=xhttp&sni=www.samsung.com#🇳🇱ОБХОД VPN || Безлимит 
+
+vless://12eece11-16ca-4389-99d8-bad7febaa6f8@fr.safepass.click:443?mode=auto&path=%2F&security=reality&encryption=none&extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxConcurrentPosts%22%3A100.0%2C%22scMaxEachPostBytes%22%3A1000000.0%2C%22scMinPostsIntervalMs%22%3A30.0%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=ELp9PUvVnkoFJYiscWrbnPXRnsYdELSCbIz9wNmMRRw&fp=chrome&allowinsecure=0&type=xhttp&sni=www.samsung.com#🇩🇪ОБХОД VPN || Резерв
+
+vless://12eece11-16ca-4389-99d8-bad7febaa6f8@ru.safepass.click:443?mode=auto&path=%2F&security=reality&encryption=none&extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxConcurrentPosts%22%3A100.0%2C%22scMaxEachPostBytes%22%3A1000000.0%2C%22scMinPostsIntervalMs%22%3A30.0%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=ELp9PUvVnkoFJYiscWrbnPXRnsYdELSCbIz9wNmMRRw&fp=chrome&allowinsecure=0&type=xhttp&sni=stats.vk-portal.net&sid=965af8960474c29c#🇧🇾ОБХОД VPN || Безлимит
+
+ss://YWVzLTEyOC1nY206MTJlZWNlMTEtMTZjYS00Mzg5LTk5ZDgtYmFkN2ZlYmFhNmY4@ru.safepass.click:442#🇷🇺ОБХОД VPN || Безлимит
